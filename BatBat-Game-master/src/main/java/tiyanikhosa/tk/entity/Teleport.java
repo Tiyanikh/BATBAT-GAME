@@ -1,0 +1,39 @@
+package tiyanikhosa.tk.entity;
+
+import javax.imageio.ImageIO;
+
+import tiyanikhosa.tk.handlers.LoggingHelper;
+import tiyanikhosa.tk.tilemap.TileMap;
+
+import java.awt.image.BufferedImage;
+import java.util.logging.Level;
+
+
+
+public class Teleport extends MapObject {
+
+    private BufferedImage[] sprites;
+
+    public Teleport(TileMap tm) {
+        super(tm);
+        facingRight = true;
+        width = height = 40;
+        cwidth = 20;
+        cheight = 40;
+        try {
+            BufferedImage spritesheet = ImageIO.read(getClass().getResourceAsStream("/Sprites/Player/Teleport.gif"));
+            sprites = new BufferedImage[9];
+            for (int i = 0; i < sprites.length; i++) {
+                sprites[i] = spritesheet.getSubimage(i * width, 0, width, height);
+            }
+            animation.setFrames(sprites);
+            animation.setDelay(1);
+        } catch (Exception e) {
+            LoggingHelper.LOGGER.log(Level.SEVERE, e.getMessage());
+        }
+    }
+
+    public void update() {
+        animation.update();
+    }
+}

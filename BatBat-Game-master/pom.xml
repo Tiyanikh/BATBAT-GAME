@@ -17,16 +17,13 @@
 	<packaging>jar</packaging>
 
 	<name>BatBat-Game</name>
-	<url>http://www.github.com/tonikolaba/BatBat-Game</url>
+	<url>http://www.github.com/tiyanikh/BatBat-Game</url>
 	<description>BatBat Game is Java Maven project game run on Spring Boot</description>
 
 	<developers>
 		<developer>
-			<name>tonikolaba</name>
-			<email>batbatgame@outlook.com</email>
-			<roles>
-				<role>Author</role>
-			</roles>
+			<name>tiyani khosa</name>
+			
 		</developer>
 	</developers>
 
@@ -191,9 +188,6 @@
 		</plugins>
 	</build>
 
-	<ciManagement>
-		<system>travis-ci</system>
-		<url>https://travis-ci.org/tonikolaba/BatBat-Game</url>
-	</ciManagement>
+	
 
 </project>
